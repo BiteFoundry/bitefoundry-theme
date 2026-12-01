@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Moved to [BiteFoundry/bitefoundry-kit](https://github.com/BiteFoundry/bitefoundry-kit)** (archived read-only to preserve historical Cargo.lock commit SHA reproducibility).
+
 # bitefoundry-theme
 
 Shared semantic theme tokens, 16 curated built-in palettes, OSC 11 automatic terminal dark/light background detection, drop-in `.toml` theme loader, and live-preview Ratatui Theme Picker for BiteFoundry TUI applications (`teams`, `outlook`, `atlassian`, `obsidian`, `onenote`, `sharepoint`, `notion`).
